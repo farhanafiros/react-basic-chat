@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8eaff;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    width: 330px;
+    background: #202033;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #0003;
+}
+
+.calculator h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.display {
+    height: 90px;
+    background: #11111c;
+    color: white;
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    word-break: break-all;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    background: #38384e;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    background: #50506a;
+    transform: scale(1.04);
+}
+
+.buttons .special {
+    background: #62627e;
+}
+
+.buttons .special:hover {
+    background: #777791;
+}
+
+.buttons .equal {
+    background: #6258e8;
+    grid-row: span 2;
+    height: 130px;
+}
+
+.buttons .equal:hover {
+    background: #5045d5;
+}
+
+.buttons .zero {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        height: 55px;
+    }
+
+    .buttons .equal {
+        height: 118px;
+    }
+}
